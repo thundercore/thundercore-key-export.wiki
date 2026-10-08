@@ -1,5 +1,6 @@
 # Exporting Your Private Key from the Trust Wallet Mobile App on iOS and Android
 
+1. Make sure you have the latest version of the Trust Wallet mobile app installed
 1. Open https://link.trustwallet.com/developer on your mobile device
 1. Authenticate with your PIN or biometrics
 1. Tap "Features" -> "Tools" -> "Export Private Key"
