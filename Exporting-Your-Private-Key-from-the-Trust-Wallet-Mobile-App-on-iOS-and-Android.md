@@ -9,7 +9,7 @@
  1. On iOS enter "ThunderCore" and tap the QR code
  1. On Android, select "ThunderCore" from the list of chains under "Private Keys"
 1. Your private key should be copied to the clipboard
-1. Import your private key into MetaMask
+1. Import your private key into MetaMask by following https://support.metamask.io/start/use-an-existing-wallet?client=mobile#import-using-a-private-key
 
 See also https://trustwallet.com/blog/product/how-to-backup-your-recovery-phrase-and-export-private-keys-in-trust-wallet
 
